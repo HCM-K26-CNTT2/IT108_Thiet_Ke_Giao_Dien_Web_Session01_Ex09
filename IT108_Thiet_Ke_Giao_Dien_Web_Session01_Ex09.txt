@@ -13,18 +13,8 @@ Sinh viên hoàn thành 3 bước (thời gian làm bài: 30 phút):
 
 
 
-Tình huống 
-	Kết quả 
-	Lý do 
-	A
-	Gửi được 
-	Đánh giá 5 sao không yêu cầu bắt buộc chọn lý do 
-	B 
-	Không gửi được 
-	Đánh giá 2 sao thuộc mức của 1 đến 3 sao nên hệ thống bắt buộc khách hàng phải chọn ít nhất một lý do trước khi gửi. 
-	C
-	Không gửi được 
-	Tuy đã chọn lý do cho mức 3 sao nhưng nội dung trong ô nhận xét dài tới 215 ký tự nên đã vượt quá giới hạn ký tự cho phép  (215-200 = 15 ký tự) 
-	D
-	Không gửi được 
-	Đã vượt quá 48 giờ quy định nên hệ thống không cho gửi đánh giá và đưa về trang chủ.
+Tình huống  Kết quả              Lý do  
+	A       Gửi được             Đánh giá 5 sao không yêu cầu bắt buộc chọn lý do 
+	B       Không gửi được       Đánh giá 2 sao thuộc mức của 1 đến 3 sao nên hệ thống bắt buộc khách hàng phải chọn ít nhất một lý do trước khi gửi. 
+	C       Không gửi được       Tuy đã chọn lý do cho mức 3 sao nhưng nội dung trong ô nhận xét dài tới 215 ký tự nên đã vượt quá giới hạn ký tự cho phép  (215-200 = 15 ký tự) 
+	D       Không gửi được       Đã vượt quá 48 giờ quy định nên hệ thống không cho gửi đánh giá và đưa về trang chủ.
